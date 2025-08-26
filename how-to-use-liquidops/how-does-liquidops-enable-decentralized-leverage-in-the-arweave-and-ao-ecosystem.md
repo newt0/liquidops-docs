@@ -1,12 +1,10 @@
 # How does LiquidOps Enable Decentralized Leverage in the Arweave and AO Ecosystem?
 
-<figure><img src="../.gitbook/assets/decentralised leverage.png" alt=""><figcaption></figcaption></figure>
-
-## **Decentralized Leverage**
+## Decentralized Leverage
 
 Decentralized leverage in the context of lending protocols refers to the process of using DeFi lending platforms to borrow and increase exposure to an asset without needing a middleman, like a bank or an exchange.
 
-## **How does it Work?**
+## How does it Work?
 
 First, you deposit a collateral into a lending protocol, in exchange for collateral tokens (like oTokens), which represent your position.
 
@@ -16,7 +14,7 @@ You then use the borrowed asset to buy more of the original asset, and deposit t
 
 This strategy is often utilized by experienced traders and borrowers on lending protocols such as Compound or Aave, but can also be applied with LiquidOps.
 
-## **How does LiquidOps Enable Decentralised Leverage in the Arweave and AO Ecosystem?**
+## How does LiquidOps Enable Decentralised Leverage in the Arweave and AO Ecosystem?
 
 One of the most widely used use cases of lending and borrowing protocols is decentralized leverage. Experienced DeFi traders frequently use this process; let’s break down how it works.
 

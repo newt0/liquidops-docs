@@ -19,6 +19,7 @@ bun i liquidops
 ```
 
 {% hint style="warning" %}
+
 ```
 @permaweb/aoconnect >= 0.0.77
 ao-tokens >= 0.0.6
@@ -55,12 +56,12 @@ You can also add optional custom configurations to the SDK:
 
 ```typescript
 const client = new LiquidOps(signer, {
-    GATEWAY_URL: "",
-    GRAPHQL_URL: "",
-    GRAPHQL_MAX_RETRIES: "",
-    GRAPHQL_RETRY_BACKOFF: "",
-    MU_URL: "",
-    CU_URL: ""
+  GATEWAY_URL: "",
+  GRAPHQL_URL: "",
+  GRAPHQL_MAX_RETRIES: "",
+  GRAPHQL_RETRY_BACKOFF: "",
+  MU_URL: "",
+  CU_URL: "",
 });
 ```
 
@@ -90,5 +91,5 @@ const lend = await client.lend({
   quantity: 1n,
 });
 
-console.log(lend)
+console.log(lend);
 ```
